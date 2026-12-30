@@ -1,0 +1,45 @@
+1	1	1	2
+2	1	4	5
+2	2	3	8
+3	1	10	11
+3	2	33	44
+3	3	4	48
+4	1	20	21
+4	2	157	178
+4	3	201	379
+4	4	5	384
+5	1	35	36
+5	2	518	554
+5	3	2334	2888
+5	4	952	3840
+6	1	56	57
+6	2	1379	1436
+6	3	14079	15515
+6	4	28668	44183
+6	5	1897	46080
+7	1	84	85
+7	2	3178	3263
+7	3	59420	62683
+7	4	351053	413736
+7	5	231248	644984
+7	6	136	645120
+8	1	120	121
+8	2	6594	6715
+8	3	199539	206254
+8	4	2503693	2709947
+8	5	6941233	9651180
+8	6	670740	10321920
+9	1	165	166
+9	2	12624	12790
+9	3	570642	583432
+9	4	12745196	13328628
+9	5	93986201	107314829
+9	6	78428542	185743371
+9	7	51189	185794560
+Exact tables through size nine verified.
+d10: all horizon-7 searches exhausted without the component-cover bound.
+C4: all horizon-8 searches exhausted without the component-cover bound.
+beta4: all horizon-7 searches exhausted without the component-cover bound.
+beta5: all horizon-9 searches exhausted without the component-cover bound.
+D(10): all 29,874,647 reduced occurrences covered, with 539 uses of 33 explicit scenarios.
+D(11): 128,532 distinct reduced candidates, all certified within eight moves.

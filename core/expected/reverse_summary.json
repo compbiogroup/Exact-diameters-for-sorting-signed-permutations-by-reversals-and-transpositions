@@ -1,0 +1,65 @@
+{
+  "deep": {
+    "3/4/5": 119,
+    "3/4/6": 7167,
+    "3/5/5": 8,
+    "3/5/6": 20
+  },
+  "deep_transitions": 3797698,
+  "example": {
+    "permutation": [
+      -9,
+      8,
+      -3,
+      -4,
+      5,
+      -6,
+      -7,
+      2,
+      -1,
+      -11,
+      -12,
+      -13,
+      10
+    ],
+    "prefix": [
+      "R1:5",
+      "T1:4:6",
+      "T2:6:7"
+    ],
+    "reduced": [
+      -5,
+      4,
+      3,
+      2,
+      -1,
+      -7,
+      -8,
+      -9,
+      6
+    ],
+    "tail_distance": 6
+  },
+  "first_filter": {
+    "adjacency_certificate": 5348711,
+    "deferred": 7314,
+    "distance10": 0,
+    "exact_found": 0,
+    "heuristic": 1571,
+    "input_classes": 5357596,
+    "one_move_certificate": 15700,
+    "stronger_contraction": 0,
+    "two_move_certificate": 5333011
+  },
+  "generations": {
+    "cycle": 1139824,
+    "expansions": 72072,
+    "first_moves": 2666664,
+    "one_operation": 234336424,
+    "reducible": 15247708,
+    "residual_occurrences": 18176676,
+    "residual_shard_classes": 11065256,
+    "second_moves": 268900632,
+    "seeds": 198
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "historical_summary_sha256": "9df38e2a73dfad356339aa1186f8546d96b53c3a3ca63f587e21e569212c4171",
+  "matched": {
+    "catalogo12_completo.tsv": "4b9701fbe88f769280aa4e228b5bc8dcc95a5104446d18366a70d4b6e479c03a",
+    "layouts12.csv": "ae2effde51c0bc107583e0a94765d009846eee3e891977ad02a558ed94c13282",
+    "layouts15.csv": "41f23a51ac2a365773577b9141f1f6497e969a7315ec57c2abff8d51a45ea2a8",
+    "pilot15_pending.tsv": "e50e267caa9dedd49bac8aa8822e52d6dea314127d5882d94e5ce613bf5dec2e",
+    "pilot_layouts.csv": "fe2c5ccaa2ef5acdf5e13f631486db432e7ce10b942ca134f75f98d2b710f1d3"
+  }
+}

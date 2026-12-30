@@ -1,0 +1,57 @@
+{
+  "blocked": {
+    "active": 634,
+    "connected": 96147840,
+    "distinct_unresolved": 1169757,
+    "generic": 42357689,
+    "layouts": 700,
+    "one": 52532268,
+    "sealed": 5039,
+    "two": 0,
+    "unresolved": 1257883
+  },
+  "distinct_before_decisions": {
+    "before_merge": "1193048",
+    "distinct": "1169928"
+  },
+  "distinct_final15": {
+    "before_merge": "0",
+    "distinct": "0"
+  },
+  "exact12": {
+    "excluded": 1026,
+    "found": 1157
+  },
+  "local": {
+    "distinct_unresolved": 23291,
+    "expanded": 336908,
+    "generated": 1010724,
+    "generic": 569084,
+    "one": 402840,
+    "seeds": 1178,
+    "two": 0,
+    "unresolved": 38800
+  },
+  "patterns": {
+    "four_arc_symmetries": 24,
+    "one_move": 1,
+    "three_arc_symmetries": 18,
+    "two_moves": 3
+  },
+  "positive12": {
+    "deferred": 2183,
+    "found": 1167745
+  },
+  "size15": {
+    "distinct_unresolved": 0,
+    "expanded": 1116080,
+    "generated": 23378880,
+    "generic": 967877,
+    "one": 16022843,
+    "seeds": 1993,
+    "two": 6388160,
+    "unresolved": 0,
+    "valid_signature": 23378880
+  },
+  "tested15": {}
+}

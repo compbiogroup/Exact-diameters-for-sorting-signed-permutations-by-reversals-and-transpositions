@@ -1,0 +1,248 @@
+{
+  "catalogue": {
+    "by_signature": {
+      "13": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 16,
+        "words": 0
+      },
+      "2-11": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 12,
+        "words": 0
+      },
+      "2-2-2-7": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 12,
+        "words": 0
+      },
+      "2-2-3-6": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 12,
+        "words": 0
+      },
+      "2-2-4-5": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 12,
+        "words": 0
+      },
+      "2-2-9": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 12,
+        "words": 0
+      },
+      "2-3-3-5": {
+        "classes": 40,
+        "reference_classes": 40,
+        "round": 17,
+        "words": 1664
+      },
+      "2-3-4-4": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 17,
+        "words": 0
+      },
+      "2-3-8": {
+        "classes": 6,
+        "reference_classes": 6,
+        "round": 12,
+        "words": 182
+      },
+      "2-4-7": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 12,
+        "words": 0
+      },
+      "2-5-6": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 12,
+        "words": 0
+      },
+      "3-10": {
+        "classes": 9,
+        "reference_classes": 9,
+        "round": 16,
+        "words": 416
+      },
+      "3-3-3-4": {
+        "classes": 29,
+        "reference_classes": 29,
+        "round": 17,
+        "words": 1079
+      },
+      "3-3-7": {
+        "classes": 1026,
+        "reference_classes": 1026,
+        "round": 13,
+        "words": 51441
+      },
+      "3-4-6": {
+        "classes": 109,
+        "reference_classes": 109,
+        "round": 14,
+        "words": 4082
+      },
+      "3-5-5": {
+        "classes": 196,
+        "reference_classes": 196,
+        "round": 15,
+        "words": 10192
+      },
+      "4-4-5": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 15,
+        "words": 0
+      },
+      "4-9": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 16,
+        "words": 0
+      },
+      "5-8": {
+        "classes": 5,
+        "reference_classes": 5,
+        "round": 16,
+        "words": 143
+      },
+      "6-7": {
+        "classes": 0,
+        "reference_classes": 0,
+        "round": 16,
+        "words": 0
+      }
+    },
+    "classes": 1420,
+    "local_properties": {
+      "2_cycle_reversal": 1664,
+      "3_cycle_local": 1079
+    },
+    "matches_reference": true,
+    "matches_reference_word_total": true,
+    "words": 69199
+  },
+  "decisions": {
+    "complete12_2-3-3-5": {
+      "exact": {
+        "excluded": 40
+      },
+      "positive": {
+        "deferred": 40,
+        "found": 46
+      },
+      "reference_excluded": 40
+    },
+    "complete12_2-3-4-4": {
+      "exact": {
+        "found": 27
+      },
+      "positive": {
+        "deferred": 27,
+        "found": 2405
+      },
+      "reference_excluded": 0
+    },
+    "complete12_3-3-3-4": {
+      "exact": {
+        "excluded": 29,
+        "found": 201
+      },
+      "positive": {
+        "deferred": 230,
+        "found": 369976
+      },
+      "reference_excluded": 29
+    },
+    "pilot15": {
+      "exact": {
+        "found": 594
+      },
+      "positive": {
+        "deferred": 594,
+        "found": 25352
+      }
+    }
+  },
+  "dense12": {
+    "connected": 2052504,
+    "distinct_unresolved": 372840,
+    "generic": 1671175,
+    "literal_checks": 6573,
+    "one": 0,
+    "python_layout_checks": 4,
+    "supports": 7820,
+    "tested": 13512960,
+    "two_cycle": 0,
+    "unresolved": 381329
+  },
+  "local_audit": {
+    "four_arc_symmetries": 24,
+    "one_move": 1,
+    "three_arc_symmetries": 18,
+    "two_moves": 3
+  },
+  "pilot15": {
+    "connected": 7048738,
+    "distinct_unresolved": 25946,
+    "generic": 7022789,
+    "literal_checks": 62,
+    "one": 0,
+    "python_layout_checks": 1,
+    "supports": 64,
+    "tested": 41430528,
+    "two_cycle": 0,
+    "unresolved": 25949
+  },
+  "reverse": {
+    "2-3-3-5": {
+      "distinct_unresolved": 40,
+      "expanded": 50908,
+      "generated": 562848,
+      "generic": 35134,
+      "one": 282637,
+      "seeds": 178,
+      "two": 244945,
+      "unresolved": 132
+    },
+    "2-3-4-4": {
+      "distinct_unresolved": 3393,
+      "expanded": 44616,
+      "generated": 782496,
+      "generic": 60333,
+      "one": 440576,
+      "seeds": 156,
+      "two": 272862,
+      "unresolved": 8725
+    },
+    "3-3-3-4": {
+      "distinct_unresolved": 8234,
+      "expanded": 42900,
+      "generated": 128700,
+      "generic": 85886,
+      "one": 28213,
+      "seeds": 150,
+      "two": 0,
+      "unresolved": 14601
+    },
+    "reversal": {
+      "distinct_unresolved": 64,
+      "expanded": 624,
+      "generated": 624,
+      "generic": 296,
+      "one": 256,
+      "seeds": 8,
+      "two": 0,
+      "unresolved": 72
+    }
+  }
+}

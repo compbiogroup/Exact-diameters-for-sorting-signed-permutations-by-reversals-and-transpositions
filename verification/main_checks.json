@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-29",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "baseline": {
+    "exact_tables_matching_recorded_sha256": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "diametral_size_ten_words": 198,
+    "size_eleven_distinct_predecessors": 128532,
+    "exclusion_runs": {
+      "d10": {
+        "horizon_excluded": 7,
+        "first_move_groups": 13191,
+        "first_moves": 13860,
+        "representatives": 63,
+        "component_cover_bound": false
+      },
+      "C4": {
+        "horizon_excluded": 8,
+        "first_move_groups": 340,
+        "first_moves": 364,
+        "representatives": 1,
+        "component_cover_bound": false
+      },
+      "beta4": {
+        "horizon_excluded": 7,
+        "first_move_groups": 138,
+        "first_moves": 286,
+        "representatives": 1,
+        "component_cover_bound": false
+      },
+      "beta5": {
+        "horizon_excluded": 9,
+        "first_move_groups": 274,
+        "first_moves": 560,
+        "representatives": 1,
+        "component_cover_bound": false
+      }
+    },
+    "size_ten_frontier": {
+      "size_nine_seeds": 51189,
+      "move_applications": 30969345,
+      "reduced_occurrences": 29874647,
+      "uncertified_occurrences": 0,
+      "certificates_replayed": 33,
+      "occurrences_covered_by_explicit_scenarios": 539
+    },
+    "first_three_beta_family_distances": [
+      2,
+      4,
+      6
+    ]
+  },
+  "first_upper_proof": {
+    "reverse_classes": 5357596,
+    "reverse_classes_receiving_final_prefix_check": 7314,
+    "matching_jobs": 421,
+    "matching_fields_equal_to_archive": [
+      "nodes",
+      "models",
+      "certified",
+      "full",
+      "digest",
+      "profiles"
+    ],
+    "matching_leaves_certified": 338264899,
+    "matching_leaves_by_signature": {
+      "14": 83840033,
+      "3-11": 39304551,
+      "3-3-3-5": 2248111,
+      "3-3-4-4": 85251425,
+      "3-3-8": 18155530,
+      "3-4-7": 15274602,
+      "3-5-6": 6752193,
+      "4-10": 25116978,
+      "4-4-6": 6830390,
+      "4-5-5": 3167870,
+      "5-9": 17713102,
+      "6-8": 18829814,
+      "7-7": 15780300
+    },
+    "matching_leaves_requiring_fallback": 0,
+    "regenerated_patterns_match_archived_file": true,
+    "pattern_audit": {
+      "stored": {
+        "2": 1183,
+        "3": 133280,
+        "5": 2002
+      },
+      "supported_five_edge_patterns": 406406,
+      "unreduced_triples": 423920
+    },
+    "reverse_first_pass": {
+      "adjacency_certificate": 5348711,
+      "deferred": 7314,
+      "distance10": 0,
+      "exact_found": 0,
+      "heuristic": 1571,
+      "input_classes": 5357596,
+      "one_move_certificate": 15700,
+      "stronger_contraction": 0,
+      "two_move_certificate": 5333011
+    }
+  },
+  "second_upper_proof": {
+    "candidate_classes_checked": 2045771,
+    "cycle_bound_certificates": 3058,
+    "one_move_certificates": 2042713
+  },
+  "size_twelve_catalogue": {
+    "classes_with_verified_signatures_and_orbits": 1420,
+    "words_in_verified_orbits": 69199,
+    "full_catalogue_regeneration_from_raw_enumeration_in_this_run": false,
+    "compact_catalogue_audit_replayed": true,
+    "historical_round_17_records_audited": true
+  },
+  "manuscript_version": 2,
+  "processes": 8,
+  "wall_clock_seconds_with_cached_tables": {
+    "baseline": 60.54,
+    "reverse": 30.01,
+    "matchings": 632.39,
+    "cut": 9.55
+  },
+  "predecessor_orbit_spot_checks": {
+    "exhaustive_reduced_word_counts_at_sizes_1_through_4": [
+      1,
+      4,
+      25,
+      208
+    ],
+    "size_twelve_signatures_sampled": 8,
+    "size_twelve_dihedral_images_checked": 208
+  }
+}

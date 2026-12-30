@@ -1,0 +1,268 @@
+{
+  "catalogues12": {
+    "3-5-5": {
+      "classes": 196,
+      "local_classes": 196,
+      "local_words": 10192,
+      "orbit_sizes": {
+        "52": 196
+      },
+      "reference_excluded": 196,
+      "words": 10192
+    },
+    "4-4-5": {
+      "classes": 0,
+      "orbit_sizes": {},
+      "reference_excluded": 0,
+      "words": 0
+    }
+  },
+  "decisions12": {
+    "dense_3-5-5": {
+      "exact": {
+        "found": 64
+      },
+      "merge": {
+        "before_merge": 383620,
+        "distinct": 379758
+      },
+      "positive": {
+        "deferred": 64,
+        "found": 379694
+      }
+    },
+    "dense_4-4-5": {
+      "exact": {
+        "found": 211
+      },
+      "merge": {
+        "before_merge": 488846,
+        "distinct": 479794
+      },
+      "positive": {
+        "deferred": 211,
+        "found": 479583
+      }
+    },
+    "local": {
+      "exact": {
+        "excluded": 196,
+        "found": 71
+      },
+      "merge": {
+        "before_merge": 1651,
+        "distinct": 1397
+      },
+      "positive": {
+        "deferred": 267,
+        "found": 1130
+      }
+    }
+  },
+  "dense": {
+    "3-5-5": {
+      "connected": 170158736,
+      "distinct_unresolved": 383620,
+      "generic": 54325611,
+      "layouts": 1434,
+      "literal_layouts": 4,
+      "one": 115435978,
+      "placements_with_words": 1362,
+      "sealed": 1029958,
+      "two": 0,
+      "unresolved": 397147
+    },
+    "4-4-5": {
+      "connected": 139092932,
+      "distinct_unresolved": 488846,
+      "generic": 55158957,
+      "layouts": 1815,
+      "literal_layouts": 4,
+      "one": 83416516,
+      "placements_with_words": 1815,
+      "sealed": 940189,
+      "two": 0,
+      "unresolved": 517459
+    }
+  },
+  "literal15": {
+    "2-3-5-6": {
+      "generated": 3024,
+      "one": 2369,
+      "pending_classes": 0,
+      "sampled": 3024,
+      "two_cycle": 608,
+      "two_general": 47
+    },
+    "2-4-4-6": {
+      "generated": 648,
+      "one": 403,
+      "pending_classes": 2939,
+      "requires_search": 8,
+      "sampled": 648,
+      "two_cycle": 216,
+      "two_general": 21
+    },
+    "2-4-5-5": {
+      "generated": 648,
+      "one": 610,
+      "pending_classes": 612,
+      "sampled": 648,
+      "two_cycle": 36,
+      "two_general": 2
+    }
+  },
+  "local": {
+    "distinct_unresolved": 1651,
+    "expanded": 36322,
+    "generated": 108966,
+    "generic": 31731,
+    "one": 74998,
+    "seeds": 127,
+    "two": 0,
+    "unresolved": 2237
+  },
+  "macro_bfs": {
+    "3": [
+      1,
+      3
+    ],
+    "4": [
+      0,
+      16
+    ],
+    "5": [
+      0,
+      7
+    ]
+  },
+  "max445_witness": {
+    "distance": 8,
+    "word": [
+      -6,
+      -1,
+      -5,
+      4,
+      -11,
+      -7,
+      2,
+      -8,
+      9,
+      -10,
+      3,
+      -12
+    ]
+  },
+  "patterns": {
+    "four_arc_symmetries": 24,
+    "one_move": 1,
+    "three_arc_symmetries": 18,
+    "two_moves": 3
+  },
+  "pilot15": {
+    "found": 2939
+  },
+  "size15": {
+    "2-3-5-6": {
+      "exact": {},
+      "generated": {
+        "3-4-6": {
+          "expanded": 87920,
+          "generated": 1055040,
+          "generic": 38048,
+          "one": 657348,
+          "seeds": 157,
+          "two": 359644,
+          "unresolved": 0
+        },
+        "3-5-5": {
+          "expanded": 219520,
+          "generated": 6585600,
+          "generic": 149944,
+          "one": 5421313,
+          "seeds": 392,
+          "two": 1014343,
+          "unresolved": 0
+        }
+      },
+      "merge": {
+        "before_merge": 0,
+        "distinct": 0
+      },
+      "pilot": {
+        "reused": 0,
+        "search": 0
+      },
+      "positive": {}
+    },
+    "2-4-4-6": {
+      "exact": {},
+      "generated": {
+        "3-4-6": {
+          "expanded": 87920,
+          "generated": 791280,
+          "generic": 26725,
+          "one": 524439,
+          "seeds": 157,
+          "two": 231454,
+          "unresolved": 8662
+        },
+        "4-4-5": {
+          "expanded": 0,
+          "generated": 0,
+          "generic": 0,
+          "one": 0,
+          "seeds": 0,
+          "two": 0,
+          "unresolved": 0
+        }
+      },
+      "merge": {
+        "before_merge": 4428,
+        "distinct": 2939
+      },
+      "pilot": {
+        "reused": 2939,
+        "search": 0
+      },
+      "positive": {}
+    },
+    "2-4-5-5": {
+      "exact": {
+        "found": 426
+      },
+      "generated": {
+        "3-5-5": {
+          "expanded": 219520,
+          "generated": 1975680,
+          "generic": 23908,
+          "one": 1722250,
+          "seeds": 392,
+          "two": 228118,
+          "unresolved": 1404
+        },
+        "4-4-5": {
+          "expanded": 0,
+          "generated": 0,
+          "generic": 0,
+          "one": 0,
+          "seeds": 0,
+          "two": 0,
+          "unresolved": 0
+        }
+      },
+      "merge": {
+        "before_merge": 780,
+        "distinct": 612
+      },
+      "pilot": {
+        "reused": 0,
+        "search": 612
+      },
+      "positive": {
+        "deferred": 426,
+        "found": 186
+      }
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "blocked": {
+    "active": 2229,
+    "after_local_filter": 170341474,
+    "connected": 362353232,
+    "distinct_unresolved": 1056194,
+    "generic": 86619475,
+    "layouts": 2340,
+    "one": 82646530,
+    "sealed": 190450,
+    "two": 0,
+    "unresolved": 1075469
+  },
+  "blocked_exact": {
+    "found": 296
+  },
+  "blocked_positive": {
+    "deferred": 296,
+    "found": 1042957
+  },
+  "catalog": {
+    "all_in_local_branch": true,
+    "classes": 109,
+    "classes_from_local_branch": 109,
+    "orbit_sizes": {
+      "26": 61,
+      "52": 48
+    },
+    "words": 4082,
+    "words_with_local_triangle": 4082
+  },
+  "exact15": {
+    "found": 89
+  },
+  "literal15": {
+    "exact_classes": 89,
+    "one": 2346,
+    "reverse_count": 3888,
+    "total": 3888,
+    "two_cycle": 1266,
+    "two_general": 276
+  },
+  "literal_layouts": 10,
+  "local": {
+    "distinct_unresolved": 8802,
+    "expanded": 60632,
+    "generated": 181896,
+    "generic": 110027,
+    "one": 57460,
+    "seeds": 212,
+    "two": 0,
+    "unresolved": 14409
+  },
+  "local_exact": {
+    "excluded": 109,
+    "found": 679
+  },
+  "local_positive": {
+    "deferred": 788,
+    "found": 7033
+  },
+  "macro_bfs": {
+    "3": [
+      1,
+      3
+    ],
+    "4": [
+      0,
+      16
+    ],
+    "6": [
+      0,
+      0,
+      672
+    ]
+  },
+  "merge12": {
+    "blocked": {
+      "before_merge": "1056194",
+      "distinct": "1043253"
+    },
+    "local": {
+      "before_merge": "8802",
+      "distinct": "7821"
+    }
+  },
+  "merge15": {
+    "before_merge": "114",
+    "distinct": "89"
+  },
+  "merge_catalog": {
+    "before_merge": "109",
+    "distinct": "109"
+  },
+  "patterns": {
+    "four_arc_symmetries": 24,
+    "one_move": 1,
+    "three_arc_symmetries": 18,
+    "two_moves": 3
+  },
+  "reference12": {
+    "excluded": 109
+  },
+  "size15": {
+    "distinct_unresolved": 114,
+    "expanded": 1200080,
+    "generated": 21601440,
+    "generic": 889583,
+    "one": 15130409,
+    "seeds": 2143,
+    "two": 5581224,
+    "unresolved": 224,
+    "valid_signature": 21601440
+  }
+}
